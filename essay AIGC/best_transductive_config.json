@@ -1,0 +1,10 @@
+{
+  "algo": "LabelSpreading",
+  "kernel": "knn",
+  "rep": "emb_pca_96",
+  "n_neighbors": 3,
+  "alpha": 0.01,
+  "gamma": null,
+  "novel_ai_rate": 0.9,
+  "mean_ai_confidence_on_novel": 0.9451687182119315
+}
